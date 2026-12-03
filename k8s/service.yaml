@@ -1,0 +1,11 @@
+# Service de notes-api : adresse stable devant les Pods portant l'étiquette app: notes-api.
+apiVersion: v1
+kind: Service
+metadata:
+  name: notes-api
+spec:
+  selector:
+    app: notes-api
+  ports:
+  - port: 80
+    targetPort: 8000
